@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>开心消消乐 - 离线版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🎮 开心消消乐</h1>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="label">分数</span>
+                    <span class="value" id="score">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">步数</span>
+                    <span class="value" id="moves">30</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">关卡</span>
+                    <span class="value" id="level">1</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-board" id="gameBoard"></div>
+        
+        <div class="controls">
+            <button class="btn" id="restartBtn">🔄 重新开始</button>
+            <button class="btn" id="hintBtn">💡 提示</button>
+        </div>
+        
+        <div class="modal" id="gameOverModal">
+            <div class="modal-content">
+                <h2 id="modalTitle">游戏结束</h2>
+                <p id="modalMessage">你的分数: <span id="finalScore">0</span></p>
+                <button class="btn" id="playAgainBtn">再玩一次</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
